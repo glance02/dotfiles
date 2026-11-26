@@ -36,3 +36,6 @@ obsidian/obconfig/.obsidian/plugins/remotely-save/data.json
 # Obsidian current workspace state.
 obsidian/obconfig/.obsidian/workspace.json
 obsidian/obconfig/.obsidian/workspace-mobile.json
+
+# MacBook 自动生成的隐藏文件
+.DS_Store
