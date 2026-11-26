@@ -8,6 +8,10 @@
       relative: false
 
 - link:
+    ~/.zshrc:
+      path: zsh/.zshrc
+      force: false
+      relink: false
     ~/.config/nvim: nvim/.config/nvim
     ~/.config/yazi: yazi/.config/yazi
     ~/.config/wezterm: wezterm/.config/wezterm

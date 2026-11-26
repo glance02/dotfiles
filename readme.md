@@ -83,6 +83,12 @@ Dotbot 会根据 `install.conf.yaml` 创建或更新配置链接。Neovim、Yazi
 
 `install-macos` 会自动初始化 Dotbot 子模块。第一条命令仅预览链接，确认目标路径都指向仓库中对应的配置目录后，再运行第二条创建链接。之后在鼠须管菜单中执行“重新部署”。
 
+## macOS zsh 配置
+
+在 `zsh/.zshrc` 维护 Tab 补全、共享命令历史、zoxide 和 Starship。`./install-macos` 会把它链接到 `~/.zshrc`。如果该路径已有文件或指向其他位置的链接，Dotbot 会保留原配置并报告冲突。首次迁移时，先备份并移开旧文件，查看其中需要保留的环境配置，再运行 `./install-macos -n` 预览链接，确认后运行 `./install-macos`。
+
+zoxide 和 Starship 只在已安装时加载。可以用 `brew install starship zoxide` 安装，之后新开一个终端标签页。
+
 ## Windows 相关配置
 
 `powershell` package 保留的是 Windows PowerShell 5.1 的路径：
