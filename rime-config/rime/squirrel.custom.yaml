@@ -1,0 +1,51 @@
+# 鼠须管用户自定义配置：匹配 weasel.custom.yaml 的 Catppuccin Mocha。
+patch:
+  "style/color_scheme": catppuccin_mocha
+  "style/color_scheme_dark": catppuccin_mocha
+  "style/font_face": "Source Han Serif SC"
+  "style/font_point": 11
+  "style/label_font_face": "Source Han Serif SC"
+  "style/label_font_point": 10
+  "style/comment_font_face": "Source Han Serif SC"
+  "style/comment_font_point": 12
+  "style/candidate_list_layout": stacked
+  "style/inline_preedit": true
+  "style/inline_candidate": false
+  "style/corner_radius": 8
+  "style/hilited_corner_radius": 8
+  "style/border_width": 1
+  "style/spacing": 8
+  "style/line_spacing": 5
+  "style/shadow_size": 0
+
+  "preset_color_schemes/catppuccin_mocha":
+    name: "Catppuccin Mocha"
+    author: Catppuccin
+    font_face: "Source Han Serif SC"
+    font_point: 11
+    label_font_face: "Source Han Serif SC"
+    label_font_point: 10
+    comment_font_face: "Source Han Serif SC"
+    comment_font_point: 12
+    inline_preedit: true
+    inline_candidate: false
+    color_space: srgb
+    back_color: 0x1E1E2E
+    border_color: 0x45475A
+    candidate_back_color: 0x00000000
+    candidate_border_color: 0x00000000
+    candidate_shadow_color: 0x00000000
+    candidate_text_color: 0xCDD6F4
+    comment_text_color: 0x9399B2
+    hilited_back_color: 0x313244
+    hilited_candidate_back_color: 0xCBA6F7
+    hilited_candidate_border_color: 0xCBA6F7
+    hilited_candidate_text_color: 0x1E1E2E
+    hilited_candidate_label_color: 0x1E1E2E
+    hilited_comment_text_color: 0x313244
+    hilited_mark_color: 0x00000000
+    hilited_text_color: 0xF5C2E7
+    label_color: 0xA6ADC8
+    nextpage_color: 0x6C7086
+    prevpage_color: 0x6C7086
+    text_color: 0xCDD6F4
