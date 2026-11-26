@@ -15,5 +15,4 @@
     # ~/.config/rclone: rclone/.config/rclone
     ~/.config/starship.toml: starship/.config/starship.toml
     ~/.config/.crossnote: crossnote/.config/.crossnote
-    # ~/.config/kitty: kitty/.config/kitty
-    ~/Library/Rime: rime-config/rime
+    ~/.config/kitty: kitty/.config/kitty

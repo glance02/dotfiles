@@ -10,6 +10,7 @@ patch:
   menu/page_size: 5
   style/horizontal: false
   style/layout/type: vertical
+  style/candidate_list_layout: stacked  # 鼠须管：译开时纵排。
 
   # 万象语法模型：使用雾凇官方参数
   grammar:
