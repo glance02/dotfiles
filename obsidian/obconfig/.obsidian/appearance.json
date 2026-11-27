@@ -1,6 +1,6 @@
 {
   "theme": "obsidian",
-  "cssTheme": "Border",
+  "cssTheme": "Catppuccin",
   "showRibbon": false,
   "interfaceFontFamily": "仿宋,Maple Mono NF CN,思源宋体",
   "textFontFamily": "华文仿宋,思源宋体,汉仪正圆,Maple Mono NF CN",
@@ -12,5 +12,6 @@
   ],
   "monospaceFontFamily": "Maple Mono NF CN",
   "nativeMenus": false,
-  "accentColor": ""
+  "accentColor": "",
+  "showViewHeader": false
 }

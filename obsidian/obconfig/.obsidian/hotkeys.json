@@ -112,5 +112,21 @@
       ],
       "key": "E"
     }
+  ],
+  "inline-annotations:annotate-selection": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "Q"
+    }
+  ],
+  "word-smith:toggle-typewriter": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "O"
+    }
   ]
 }

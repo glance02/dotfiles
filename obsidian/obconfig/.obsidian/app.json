@@ -1,6 +1,6 @@
 {
   "spellcheck": false,
-  "vimMode": false,
+  "vimMode": true,
   "readableLineLength": true,
   "showIndentGuide": false,
   "promptDelete": false,
@@ -8,5 +8,8 @@
   "showInlineTitle": false,
   "showLineNumber": false,
   "newLinkFormat": "relative",
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "userIgnoreFilters": [
+    "Word-Smith/ws-revisions/"
+  ]
 }

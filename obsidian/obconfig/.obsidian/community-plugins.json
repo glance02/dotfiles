@@ -1,10 +1,11 @@
 [
   "remotely-save",
-  "custom-font-loader",
   "agent-client",
   "obsidian-git",
-  "word-count-calendar",
   "easy-typing-obsidian",
   "cursor-smith",
+  "vim-im-control",
+  "custom-font-loader",
+  "inline-annotations",
   "word-smith"
 ]

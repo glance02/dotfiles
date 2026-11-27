@@ -156,6 +156,54 @@
   },
   "savedSessions": [
     {
+      "sessionId": "01a212b4-5d58-7c12-ae5b-870a4c36e3a7",
+      "agentId": "codex-acp",
+      "cwd": "D:\\0作业\\文学\\novel",
+      "title": "你帮我找一些知名作品中有关于雪的一些文本，摘取相关部分告诉我",
+      "createdAt": "2026-11-25T12:41:56.074Z",
+      "updatedAt": "2026-11-25T13:45:04.564Z"
+    },
+    {
+      "sessionId": "01a21297-9bc1-72a0-a309-29f4c4f34cf3",
+      "agentId": "codex-acp",
+      "cwd": "D:\\0作业\\文学\\郁玺的日记\\2026年",
+      "title": "你帮我按照我的这个项目整理一下，我这是写日记的项目，你帮我在这个文件里面加上我之前的日记字数，...",
+      "createdAt": "2026-11-25T12:08:31.335Z",
+      "updatedAt": "2026-11-25T12:08:31.339Z"
+    },
+    {
+      "sessionId": "01a2079f-8365-7982-ac3c-837e20e2e82c",
+      "agentId": "codex-acp",
+      "cwd": "D:\\0作业\\文学\\novel",
+      "title": "你觉得我这个故事还需要哪里要补充的？",
+      "createdAt": "2026-11-23T09:21:25.858Z",
+      "updatedAt": "2026-11-23T09:46:12.141Z"
+    },
+    {
+      "sessionId": "01a2077d-915f-7381-b55c-c3ac9464db0b",
+      "agentId": "codex-acp",
+      "cwd": "D:\\0作业\\文学\\郁玺的日记\\2026年",
+      "title": "我之前使用了一个叫作Word Count Calendar的插件来记录我的写作字数，这个插件会...",
+      "createdAt": "2026-11-23T08:24:45.343Z",
+      "updatedAt": "2026-11-23T08:24:45.347Z"
+    },
+    {
+      "sessionId": "01a20770-1a58-7af1-aaaf-dccbbb488925",
+      "agentId": "codex-acp",
+      "cwd": "D:\\0作业\\文学\\novel",
+      "title": "我之前使用了一个叫作Word Count Calendar的插件来记录我的写作字数，这个插件会...",
+      "createdAt": "2026-11-23T08:10:42.264Z",
+      "updatedAt": "2026-11-23T08:17:32.161Z"
+    },
+    {
+      "sessionId": "01a1fe61-8035-7571-a1ac-76ef087da286",
+      "agentId": "codex-acp",
+      "cwd": "D:\\0作业\\文学\\novel",
+      "title": "我想在obsidian里面读文章然后自己写点批注，有没有什么办法？obsidian的脚注是什么",
+      "createdAt": "2026-11-21T13:54:02.201Z",
+      "updatedAt": "2026-11-21T14:48:36.687Z"
+    },
+    {
       "sessionId": "01a1ea86-16de-7de0-a610-705e574bdace",
       "agentId": "codex-acp",
       "cwd": "D:\\0作业\\文学\\novel",
