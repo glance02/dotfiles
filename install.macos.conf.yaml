@@ -17,3 +17,4 @@
     ~/.config/starship.toml: starship/.config/starship.toml
     ~/.config/.crossnote: crossnote/.config/.crossnote
     ~/.config/kitty: kitty/.config/kitty
+    ~/code/obsidian/Novel/.obsidian: obsidian/obconfig/.obsidian
