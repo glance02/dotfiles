@@ -34,3 +34,5 @@ export PATH="/opt/homebrew/bin:$PATH"
 
 # clash的配置
 export https_proxy=http://127.0.0.1:7897 http_proxy=http://127.0.0.1:7897 all_proxy=socks5://127.0.0.1:7897
+
+source "$(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"

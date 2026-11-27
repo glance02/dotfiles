@@ -1,7 +1,8 @@
 return {
   {
     "sphamba/smear-cursor.nvim",
-    enabled = not vim.g.neovide and vim.env.NVIM_REMOTE_NEOVIDE ~= "1",
+    -- enabled = not vim.g.neovide and vim.env.NVIM_REMOTE_NEOVIDE ~= "1",
+    enabled = false,
 
     event = "VeryLazy",
 
