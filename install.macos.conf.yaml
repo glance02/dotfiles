@@ -1,0 +1,19 @@
+# macOS-only links. Keep this separate from install.conf.yaml, which includes
+# Windows-specific destinations.
+- defaults:
+    link:
+      create: true
+      force: true
+      relink: true
+      relative: false
+
+- link:
+    ~/.zshrc: zsh/.zshrc
+    ~/.config/nvim: nvim/.config/nvim
+    ~/.config/yazi: yazi/.config/yazi
+    ~/.config/wezterm: wezterm/.config/wezterm
+    # ~/.config/glow: glow/.config/glow
+    # ~/.config/rclone: rclone/.config/rclone
+    ~/.config/starship.toml: starship/.config/starship.toml
+    ~/.config/.crossnote: crossnote/.config/.crossnote
+    ~/.config/kitty: kitty/.config/kitty

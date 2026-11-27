@@ -13,3 +13,4 @@ __patch:
   menu/page_size: 5
   style/horizontal: true
   style/layout/type: horizontal
+  style/candidate_list_layout: linear  # 鼠须管：译关时横排。
