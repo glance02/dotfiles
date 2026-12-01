@@ -11,5 +11,6 @@
   "alwaysUpdateLinks": true,
   "userIgnoreFilters": [
     "Word-Smith/ws-revisions/"
-  ]
+  ],
+  "attachmentFolderPath": "./figures"
 }

@@ -1,5 +1,8 @@
 # 鼠须管用户自定义配置：匹配 weasel.custom.yaml 的 Catppuccin Mocha。
 patch:
+  "app_options/+":
+    md.obsidian:
+      ascii_mode: false
   "style/color_scheme": catppuccin_mocha
   "style/color_scheme_dark": catppuccin_mocha
   "style/font_face": "Source Han Serif SC"

@@ -85,7 +85,7 @@
   "vimPanelHeight": 23,
   "barBottomGap": 0,
   "focusedFileMode": false,
-  "enableTypewriter": false,
+  "enableTypewriter": true,
   "editorPaddingH": 100,
   "zenEnabled": false,
   "zenTitlebarMatch": true,
@@ -703,9 +703,11 @@
     "何处/T/大纲.md": 150,
     "11月/11.25.md": 491,
     "恶人书/大纲.md": 585,
-    "恶人书/雪债.md": 577,
+    "恶人书/雪债.md": 576,
     "虫/大纲.md": 578,
-    "11月/11.27.md": 0
+    "11月/11.27.md": 1202,
+    "file:/Users/glance/Desktop/驾校/小技巧.md": 50,
+    "12月/12.01.md": 187
   },
   "exportOpts": {
     "format": "docx",
