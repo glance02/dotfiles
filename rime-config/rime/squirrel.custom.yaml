@@ -2,7 +2,7 @@
 patch:
   "app_options/+":
     md.obsidian:
-      ascii_mode: false
+      vim_mode: true
   "style/color_scheme": catppuccin_mocha
   "style/color_scheme_dark": catppuccin_mocha
   "style/font_face": "Source Han Serif SC"
