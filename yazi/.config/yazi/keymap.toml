@@ -4,11 +4,34 @@ on   = [ "g", "c" ]
 run  = "plugin vcs-files"
 desc = "Show Git file changes"
 
+# vfs的快捷键
+[[mgr.prepend_keymap]]
+on   = [ "g", "s", "s" ]
+run  = "cd sftp://sputnik"
+desc = "Go to sputnik"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "s", "g" ]
+run  = "cd sftp://glance"
+desc = "Go to glance"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "s", "m" ]
+run  = "cd sftp://myserver"
+desc = "Go to myserver"
+
+[[mgr.prepend_keymap]]
+on   = [ "g", "s", "a" ]
+run  = "cd sftp://mac"
+desc = "Go to mac"
+
+# 放大预览
 [[mgr.prepend_keymap]]
 on   = "T"
 run  = "plugin toggle-pane max-preview"
 desc = "Maximize or restore the preview pane"
 
+# 智能筛选
 [[mgr.prepend_keymap]]
 on   = "F"
 run  = "plugin smart-filter"

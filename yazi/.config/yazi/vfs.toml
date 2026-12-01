@@ -1,1 +1,21 @@
-[services]
+[sftp.sputnik]
+host = "100.116.63.61"
+user = "86199"
+port = 22
+
+[sftp.glance]
+host = "100.118.213.39"
+user = "glance"
+port = 22
+
+[sftp.mac]
+host = "100.100.131.28"
+user = "glance"
+port = 22
+
+[sftp.myserver]
+host = "121.43.249.54"
+user = "root"
+port = 6419
+
+
