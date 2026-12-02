@@ -13,7 +13,7 @@
       "id": "codex-acp",
       "displayName": "Codex",
       "apiKeySecretId": "",
-      "command": "C:\\nvm4w\\nodejs\\codex-acp",
+      "command": "/opt/homebrew/bin/codex-acp",
       "args": [],
       "env": [],
       "enabled": true
@@ -128,7 +128,7 @@
     "tables": true
   },
   "debugMode": false,
-  "nodePath": "C:\\nvm4w\\nodejs\\node.exe",
+  "nodePath": "/opt/homebrew/bin/node",
   "exportSettings": {
     "defaultFolder": "Agent Client",
     "filenameTemplate": "agent_client_{date}_{time}",
@@ -152,9 +152,17 @@
     "maxNoteLength": 10000,
     "maxSelectionLength": 10000,
     "showEmojis": true,
-    "fontSize": 19
+    "fontSize": 16
   },
   "savedSessions": [
+    {
+      "sessionId": "01a231e3-46ca-7032-a860-a3940da6a32e",
+      "agentId": "codex-acp",
+      "cwd": "/Users/glance/code/obsidian/Novel",
+      "title": "泥嚎",
+      "createdAt": "2026-12-01T13:55:35.707Z",
+      "updatedAt": "2026-12-01T13:57:40.023Z"
+    },
     {
       "sessionId": "01a212b4-5d58-7c12-ae5b-870a4c36e3a7",
       "agentId": "codex-acp",

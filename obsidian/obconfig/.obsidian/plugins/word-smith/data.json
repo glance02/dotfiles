@@ -69,10 +69,10 @@
   "zenMode": true,
   "fullscreen": true,
   "leftSidebar": false,
-  "rightSidebar": true,
+  "rightSidebar": false,
   "hideProperties": true,
   "hideInlineTitle": true,
-  "zenHideWindowTitle": false,
+  "zenHideWindowTitle": true,
   "hideStatusBar": true,
   "hideLinkedMentions": true,
   "hideScrollBar": false,
@@ -80,7 +80,7 @@
   "zenHideBar": false,
   "barPeekMs": 2000,
   "caretMarginPx": 4,
-  "zenEscExits": true,
+  "zenEscExits": false,
   "zenPanes": true,
   "vimPanelHeight": 23,
   "barBottomGap": 0,
@@ -707,7 +707,8 @@
     "虫/大纲.md": 578,
     "11月/11.27.md": 1202,
     "file:/Users/glance/Desktop/驾校/小技巧.md": 50,
-    "12月/12.01.md": 188
+    "12月/12.01.md": 797,
+    "知识积累/别人的文/让我们重新安排一场死亡.md": 16934
   },
   "exportOpts": {
     "format": "docx",
