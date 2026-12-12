@@ -17,6 +17,7 @@ fi
 
 # lazygit的别名
 alias gg='lazygit'
+alias n2n='sudo /Users/glance/code/github/n2n/edge /Users/glance/code/github/n2n/edge.conf'
 
 # 共用 ~/.config/starship.toml
 if command -v starship >/dev/null 2>&1; then
@@ -39,9 +40,6 @@ export PATH="/opt/homebrew/bin:$PATH"
 export https_proxy=http://127.0.0.1:7897 http_proxy=http://127.0.0.1:7897 all_proxy=socks5://127.0.0.1:7897
 
 source "$(brew --prefix)/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh"
-
-# Let Starship render the active Conda environment.
-export CONDA_CHANGEPS1=false
 
 # >>> conda initialize >>>
 # !! Contents within this block are managed by 'conda init' !!
