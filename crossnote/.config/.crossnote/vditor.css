@@ -1,0 +1,371 @@
+/* Please visit the URL below for more information: */
+/*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
+#app .vditor-reset {
+  background-color: #1e1e2e;
+  color: #cdd6f4;
+  font-family: "Segoe UI", "Noto Sans", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+  font-family: "宋体", "SimSun", "汉仪正圆", serif !important;
+  font-size: 16px !important;
+  line-height: 1.75 !important;
+  caret-color: #f5e0dc;
+}
+#app .vditor-reset h1,
+#app .vditor-reset h2,
+#app .vditor-reset h3,
+#app .vditor-reset h4,
+#app .vditor-reset h5,
+#app .vditor-reset h6 {
+  color: #b4befe;
+  font-weight: 600;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  border-bottom: none;
+}
+#app .vditor-reset h1 {
+  font-size: 2em;
+  border-bottom: 2px solid #45475a;
+  padding-bottom: 0.3em;
+  color: #cba6f7;
+}
+#app .vditor-reset h2 {
+  font-size: 1.5em;
+  border-bottom: 1px solid #313244;
+  padding-bottom: 0.2em;
+}
+#app .vditor-reset h3 {
+  font-size: 1.25em;
+  color: #74c7ec;
+}
+#app .vditor-reset h4 {
+  color: #89dceb;
+}
+#app .vditor-reset h5 {
+  color: #94e2d5;
+}
+#app .vditor-reset h6 {
+  color: #a6e3a1;
+}
+#app .vditor-reset a {
+  color: #89b4fa;
+  text-decoration: none;
+}
+#app .vditor-reset a:hover {
+  color: #89dceb;
+  text-decoration: underline;
+}
+#app .vditor-reset strong {
+  color: #fab387;
+  font-weight: 700;
+}
+#app .vditor-reset em {
+  color: #a6e3a1;
+  font-style: italic;
+}
+#app .vditor-reset del {
+  color: #7f849c;
+}
+#app .vditor-reset code {
+  background-color: #313244;
+  color: #fab387;
+  border-radius: 4px;
+  padding: 0.15em 0.4em;
+  font-size: 0.875em;
+  font-family: "JetBrains Mono", "Fira Code", "Cascadia Code";
+}
+#app .vditor-reset pre {
+  border: 1px solid #45475a;
+  border-radius: 8px;
+  padding: 1em 1.2em;
+  overflow-x: auto;
+}
+#app .vditor-reset pre code {
+  background: transparent;
+  color: #cdd6f4;
+  padding: 0;
+  font-size: 0.875em;
+}
+#app .vditor-reset blockquote {
+  border-left: 4px solid #cba6f7;
+  background-color: #181825;
+  color: #bac2de;
+  margin: 1em 0;
+  padding: 0.6em 1.2em;
+  border-radius: 0 6px 6px 0;
+}
+#app .vditor-reset blockquote p {
+  margin: 0;
+}
+#app .vditor-reset table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 1em 0;
+}
+#app .vditor-reset table thead tr {
+  background-color: #313244;
+  color: #b4befe;
+  font-weight: 600;
+}
+#app .vditor-reset table tbody tr {
+  background-color: #1e1e2e;
+}
+#app .vditor-reset table tbody tr:nth-child(even) {
+  background-color: #181825;
+}
+#app .vditor-reset table tbody tr:hover {
+  background-color: #313244;
+}
+#app .vditor-reset table td,
+#app .vditor-reset table th {
+  border: 1px solid #45475a;
+  padding: 0.5em 0.9em;
+  text-align: left;
+}
+#app .vditor-reset hr {
+  border: none;
+  border-top: 2px solid #45475a;
+  margin: 2em 0;
+}
+#app .vditor-reset ul,
+#app .vditor-reset ol {
+  padding-left: 1.5em;
+}
+#app .vditor-reset li {
+  margin: 0.25em 0;
+}
+#app .vditor-reset li::marker {
+  color: #cba6f7;
+}
+#app .vditor-reset img {
+  border-radius: 6px;
+  max-width: 100%;
+}
+#app .vditor-reset mark {
+  background-color: #f9e2af;
+  color: #1e1e2e;
+  border-radius: 3px;
+  padding: 0.1em 0.3em;
+}
+#app .vditor-reset kbd {
+  background-color: #45475a;
+  color: #cdd6f4;
+  border: 1px solid #585b70;
+  border-radius: 4px;
+  padding: 0.1em 0.5em;
+  font-size: 0.85em;
+  font-family: monospace;
+}
+#app .vditor-reset input[type="checkbox"] {
+  accent-color: #cba6f7;
+}
+#app .vditor-reset h1 {
+  text-align: center;
+  border-bottom: none !important;
+  padding-bottom: 0;
+}
+#app .vditor-reset h2 {
+  border-bottom: none !important;
+  padding-bottom: 0.2em;
+}
+#app .vditor-reset pre,
+#app .vditor-reset pre[class*="language-"],
+#app .vditor-reset .highlight pre,
+#app .vditor-reset .code-chunk,
+#app .vditor-reset .code-chunk .input-div,
+#app .vditor-reset .code-chunk .output-div {
+  background: #313244 !important;
+  color: #cdd6f4 !important;
+  border-color: #45475a !important;
+}
+#app .vditor-reset pre code,
+#app .vditor-reset pre code[class*="language-"] {
+  background: transparent !important;
+  color: inherit !important;
+}
+#app .vditor-reset table {
+  border-collapse: collapse;
+}
+#app .vditor-reset table thead tr,
+#app .vditor-reset table th {
+  background-color: #313244 !important;
+  color: #b4befe !important;
+}
+#app .vditor-reset table td,
+#app .vditor-reset table th {
+  border: 1px solid #45475a !important;
+}
+#app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > .vditor-ir__preview,
+#app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]) + .vditor-wysiwyg__preview {
+  display: none !important;
+}
+#app .vditor-reset .vditor-ir__node[data-type="code-block"]:not(.vditor-ir__node--expand) > pre.vditor-ir__marker--pre {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+#app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:first-child {
+  margin-bottom: 1em;
+}
+@supports (anchor-scope: --source) {
+  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"],
+  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] {
+    position: relative;
+    anchor-scope: --source;
+  }
+  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]),
+  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) {
+    anchor-name: --source;
+  }
+  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]),
+  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]),
+  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre,
+  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre {
+    box-sizing: border-box;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    transition: none;
+  }
+  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code,
+  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code,
+  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre > code,
+  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre > code {
+    display: block;
+    white-space: inherit;
+    overflow: visible;
+    tab-size: 4;
+    line-height: 1.6;
+    font-variant-ligatures: none;
+    padding: 0;
+    margin: 0;
+  }
+  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code,
+  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code {
+    caret-color: #f5e0dc;
+    -webkit-text-fill-color: transparent;
+  }
+  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview),
+  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) {
+    display: block !important;
+    position: absolute;
+    position-anchor: --source;
+    top: anchor(top);
+    left: anchor(left);
+    width: anchor-size(width);
+    height: anchor-size(height);
+    margin: 0;
+    min-height: 0;
+    background: transparent !important;
+    border-color: transparent !important;
+    pointer-events: none;
+    user-select: none;
+    overflow: hidden;
+    z-index: 1;
+  }
+  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) code span,
+  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) code span {
+    font: inherit;
+  }
+}
+#app .vditor-reset ::selection {
+  background: rgba(137, 180, 250, 0.32);
+}
+#app .vditor-reset h1,
+#app .vditor-reset h2,
+#app .vditor-reset h3,
+#app .vditor-reset h4,
+#app .vditor-reset h5,
+#app .vditor-reset h6 {
+  line-height: 1.35;
+}
+#app .vditor-reset table tr:nth-child(even) td {
+  background-color: #181825;
+}
+#app .vditor-reset table tr:hover td {
+  background-color: #313244;
+}
+#app .vditor-reset pre code .hljs-keyword,
+#app .vditor-reset pre code .hljs-selector-tag {
+  color: #cba6f7;
+}
+#app .vditor-reset pre code .hljs-string,
+#app .vditor-reset pre code .hljs-addition,
+#app .vditor-reset pre code .hljs-regexp {
+  color: #a6e3a1;
+}
+#app .vditor-reset pre code .hljs-title,
+#app .vditor-reset pre code .hljs-title.function_ {
+  color: #89b4fa;
+}
+#app .vditor-reset pre code .hljs-number,
+#app .vditor-reset pre code .hljs-built_in,
+#app .vditor-reset pre code .hljs-literal {
+  color: #fab387;
+}
+#app .vditor-reset pre code .hljs-comment,
+#app .vditor-reset pre code .hljs-quote {
+  color: #7f849c;
+  font-style: italic;
+}
+#app .vditor-reset pre code .hljs-title.class_,
+#app .vditor-reset pre code .hljs-type,
+#app .vditor-reset pre code .hljs-attr {
+  color: #f9e2af;
+}
+#app .vditor-reset pre code .hljs-operator {
+  color: #89dceb;
+}
+#app .vditor-reset pre code .hljs-variable {
+  color: #cdd6f4;
+}
+#app .vditor-reset pre code .hljs-punctuation {
+  color: #9399b2;
+}
+#app .vditor-reset pre code .hljs-property,
+#app .vditor-reset pre code .hljs-attribute {
+  color: #b4befe;
+}
+#app .vditor-reset pre code .hljs-tag,
+#app .vditor-reset pre code .hljs-name,
+#app .vditor-reset pre code .hljs-deletion {
+  color: #f38ba8;
+}
+#app .vditor-reset.vditor-sv {
+  font-family: "JetBrains Mono", "Cascadia Code", "SimSun", monospace !important;
+}
+html,
+body,
+#app {
+  background-color: #1e1e2e;
+  color: #cdd6f4;
+}
+#app {
+  --panel-background-color: #1e1e2e;
+  --toolbar-background-color: #1e1e2e;
+  --toolbar-icon-color: #a6adc8;
+  --toolbar-icon-hover-color: #89b4fa;
+  --textarea-background-color: #1e1e2e;
+  --textarea-text-color: #cdd6f4;
+  --second-color: #a6adc8;
+  --border-color: #45475a;
+  --ir-heading-color: #89b4fa;
+  --ir-title-color: #a6adc8;
+  --ir-bi-color: #89dceb;
+  --ir-link-color: #89b4fa;
+  --ir-bracket-color: #a6adc8;
+  --ir-paren-color: #89dceb;
+}
+#app .vditor-toolbar,
+#app .vditor-outline {
+  background-color: #1e1e2e;
+  color: #cdd6f4;
+}
+#app .vditor-panel,
+#app .vditor-hint {
+  background-color: #313244;
+  color: #cdd6f4;
+}
+#ln-gutter .ln {
+  color: #a6adc8;
+}
