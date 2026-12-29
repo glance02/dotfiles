@@ -2,8 +2,12 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const ext = path.join(require('node:os').homedir(), '.vscode', 'extensions');
-const easy = fs.readdirSync(ext).filter(x => x.startsWith('mrcrowl.easy-less-')).sort((a,b)=>a.localeCompare(b,'en',{numeric:true})).pop();
-const less = require(easy ? path.join(ext,easy,'node_modules','less') : 'less');
+const easy = (fs.existsSync(ext) ? fs.readdirSync(ext) : [])
+  .filter(name => name.startsWith('mrcrowl.easy-less-'))
+  .sort((a,b) => b.localeCompare(a,'en',{numeric:true}))
+  .map(name => path.join(ext,name,'node_modules','less'))
+  .find(dir => fs.existsSync(path.join(dir,'package.json')));
+const less = require(easy || 'less');
 const mpe = fs.readFileSync(path.join(__dirname,'style.less'),'utf8');
 const marker = '.markdown-preview.markdown-preview {';
 const start = mpe.indexOf(marker);

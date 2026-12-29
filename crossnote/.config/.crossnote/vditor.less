@@ -4,16 +4,51 @@
   .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]) + .vditor-wysiwyg__preview {
     display: none !important;
   }
-  .vditor-ir__node[data-type="code-block"]:not(.vditor-ir__node--expand) > pre.vditor-ir__marker--pre {
-    border: 0;
-    margin: 0;
-    padding: 0;
+  .vditor-ir__node[data-type="code-block"] {
+    // Vditor expands all markers inline. The source pre needs a single box
+    // between the fences so the highlighted overlay has a stable anchor.
+    > pre.vditor-ir__marker--pre {
+      transition: none;
+    }
+    &.vditor-ir__node--expand > pre.vditor-ir__marker--pre {
+      display: block;
+    }
+    &:not(.vditor-ir__node--expand) > pre.vditor-ir__marker--pre {
+      border: 0;
+      margin: 0;
+      padding: 0;
+    }
   }
   .vditor-wysiwyg__block[data-type="code-block"] > pre:first-child {
     margin-bottom: 1em;
   }
   // Keep one editable box. Overlay only highlighted code, never diagrams or math.
   @supports (anchor-scope: --source) {
+    .code-layout() {
+      box-sizing: border-box;
+      white-space: pre-wrap;
+      > code, > code span {
+        overflow-wrap: anywhere;
+        word-break: normal;
+      }
+      transition: none;
+      > code {
+        display: block;
+        white-space: inherit;
+        overflow: visible;
+        tab-size: 4;
+        line-height: 1.6;
+        font-variant-ligatures: none;
+        padding: 0;
+        margin: 0;
+      }
+    }
+    // Match the editable layer even before focus, including wrapped lines.
+    .vditor-ir__node[data-type="code-block"] > pre.vditor-ir__preview:has(> code.hljs:not(.vditor-linenumber) span[class*="hljs-"]),
+    .vditor-wysiwyg__block[data-type="code-block"] > pre.vditor-wysiwyg__preview:has(> code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) {
+      .code-layout();
+      code span { font: inherit; }
+    }
     .vditor-ir__node--expand[data-type="code-block"],
     .vditor-wysiwyg__block[data-type="code-block"] {
       position: relative;
@@ -21,21 +56,7 @@
       > pre:not([style*="display: none"]):not([style*="display:none"]):has(+ pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) {
         anchor-name: --source;
         &, & + pre {
-          box-sizing: border-box;
-          white-space: pre-wrap;
-          overflow-wrap: anywhere;
-          word-break: normal;
-          transition: none;
-          > code {
-            display: block;
-            white-space: inherit;
-            overflow: visible;
-            tab-size: 4;
-            line-height: 1.6;
-            font-variant-ligatures: none;
-            padding: 0;
-            margin: 0;
-          }
+          .code-layout();
         }
         > code {
           caret-color: @rosewater;
