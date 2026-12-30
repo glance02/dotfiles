@@ -32,24 +32,46 @@
     padding-bottom: 0.2em;
   }
 
-  // Prism 代码高亮：覆盖 MPE 导出 HTML 自带的默认浅色 token。
-  .token.keyword              { color: @mauve; }
-  .token.string               { color: @green; }
-  .token.function             { color: @blue; }
-  .token.number               { color: @peach; }
-  .token.comment              { color: @overlay1; font-style: italic; }
-  .token.class-name           { color: @yellow; }
-  .token.operator             { color: @sky; }
-  .token.variable             { color: @text; }
-  .token.punctuation          { color: @overlay2; }
-  .token.boolean              { color: @peach; }
-  .token.property             { color: @lavender; }
-  .token.tag                  { color: @red; }
-  .token.attr-name            { color: @yellow; }
-  .token.attr-value           { color: @green; }
-  .token.builtin              { color: @peach; }
-  .token.selector             { color: @mauve; }
-  .token.important            { color: @red; font-weight: bold; }
+  // MPE 使用 Prism，Markdown Editor 使用 Highlight.js。只为已有标记着色。
+  pre code {
+    .token.keyword, .token.selector, .token.atrule,
+    .hljs-keyword, .hljs-selector-tag, .hljs-doctag { color: @mauve; }
+
+    .token.function, .token.function-name, .token.url,
+    .hljs-title, .hljs-link { color: @blue; }
+
+    .token.builtin, .token.builtin-name, .token.function.builtin,
+    .hljs-built_in, .hljs-variable.language_ { color: @sapphire; }
+
+    .token.string, .token.char, .token.attr-value, .token.inserted,
+    .hljs-string, .hljs-addition { color: @green; }
+
+    .token.variable, .token.environment, .token.interpolation-punctuation,
+    .hljs-variable, .hljs-template-variable { color: @flamingo; }
+
+    .token.parameter, .token.number, .token.boolean, .token.constant,
+    .hljs-params, .hljs-number, .hljs-literal { color: @peach; }
+
+    .token.operator, .token.entity, .hljs-operator { color: @sky; }
+    // Prism 默认给运算符和 URL 加浅色底。
+    .token.operator, .token.entity, .token.url { background: transparent; }
+
+    .token.class-name, .token.type, .token.namespace, .token.attr-name,
+    .hljs-title.class_, .hljs-type, .hljs-attr, .hljs-selector-class { color: @yellow; }
+
+    .token.property, .token.symbol, .token.annotation,
+    .hljs-property, .hljs-attribute, .hljs-symbol, .hljs-meta,
+    .hljs-selector-id, .hljs-selector-attr, .hljs-selector-pseudo { color: @lavender; }
+
+    .token.regex, .hljs-regexp { color: @pink; }
+    .token.comment, .token.prolog, .token.doctype, .token.cdata,
+    .hljs-comment, .hljs-quote { color: @overlay1; font-style: italic; }
+    .token.punctuation, .hljs-punctuation { color: @overlay2; }
+    .token.tag, .token.deleted, .token.important,
+    .hljs-tag, .hljs-name, .hljs-deletion, .hljs-section { color: @red; }
+    .token.important { font-weight: bold; }
+    .token.interpolation, .hljs-subst { color: @text; }
+  }
 
   // 导出 HTML 时，MPE 默认会给 `pre[class*=language-]` 白底；
   // 这里使用当前主题的代码块背景。

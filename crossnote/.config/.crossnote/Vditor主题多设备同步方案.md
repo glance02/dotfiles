@@ -34,3 +34,21 @@ node "$HOME/.config/.crossnote/build-vditor.cjs"
 ```
 
 **其他设备**在 dotfiles 仓库执行 `git pull`，然后重新打开 Markdown Editor。无需重新编译或修改设置。只有本机用户目录路径变化时才需要重新生成引用。
+
+## 可选的 Shell 命令高亮
+
+Markdown Editor 0.1.22 使用的 Highlight.js 11.7.0 不认识 `zsh`，也不会标记部分命令和路径。[shell-highlight.cjs](./shell-highlight.cjs) 修改插件 `media/dist/main.js` 中选择高亮语言的调用，给 Bash 和 PowerShell 增加常见命令、参数和方法名规则。Zsh 代码块复用 Bash 语法，不提供完整的 Zsh 解析。
+
+在需要增强的设备上运行以下命令，关闭并重新打开 Markdown Editor。可用 [AutoDL 安装说明](../../../autodl/README.md) 检查命令、路径和参数的颜色。
+
+```sh
+node "$HOME/.config/.crossnote/shell-highlight.cjs" --apply
+```
+
+默认查找 `~/.vscode/extensions/zaaack.markdown-editor-0.1.22`。自定义安装位置可在参数末尾追加插件目录。脚本更新或重装该版本后需再次应用。其他版本会停止，需先确认兼容性。只更新 CSS 时无需重新应用。
+
+撤销增强并保留主题配色：
+
+```sh
+node "$HOME/.config/.crossnote/shell-highlight.cjs" --remove
+```

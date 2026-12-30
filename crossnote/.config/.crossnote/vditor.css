@@ -168,6 +168,117 @@
   border-bottom: none !important;
   padding-bottom: 0.2em;
 }
+#app .vditor-reset pre code .token.keyword,
+#app .vditor-reset pre code .token.selector,
+#app .vditor-reset pre code .token.atrule,
+#app .vditor-reset pre code .hljs-keyword,
+#app .vditor-reset pre code .hljs-selector-tag,
+#app .vditor-reset pre code .hljs-doctag {
+  color: #cba6f7;
+}
+#app .vditor-reset pre code .token.function,
+#app .vditor-reset pre code .token.function-name,
+#app .vditor-reset pre code .token.url,
+#app .vditor-reset pre code .hljs-title,
+#app .vditor-reset pre code .hljs-link {
+  color: #89b4fa;
+}
+#app .vditor-reset pre code .token.builtin,
+#app .vditor-reset pre code .token.builtin-name,
+#app .vditor-reset pre code .token.function.builtin,
+#app .vditor-reset pre code .hljs-built_in,
+#app .vditor-reset pre code .hljs-variable.language_ {
+  color: #74c7ec;
+}
+#app .vditor-reset pre code .token.string,
+#app .vditor-reset pre code .token.char,
+#app .vditor-reset pre code .token.attr-value,
+#app .vditor-reset pre code .token.inserted,
+#app .vditor-reset pre code .hljs-string,
+#app .vditor-reset pre code .hljs-addition {
+  color: #a6e3a1;
+}
+#app .vditor-reset pre code .token.variable,
+#app .vditor-reset pre code .token.environment,
+#app .vditor-reset pre code .token.interpolation-punctuation,
+#app .vditor-reset pre code .hljs-variable,
+#app .vditor-reset pre code .hljs-template-variable {
+  color: #f2cdcd;
+}
+#app .vditor-reset pre code .token.parameter,
+#app .vditor-reset pre code .token.number,
+#app .vditor-reset pre code .token.boolean,
+#app .vditor-reset pre code .token.constant,
+#app .vditor-reset pre code .hljs-params,
+#app .vditor-reset pre code .hljs-number,
+#app .vditor-reset pre code .hljs-literal {
+  color: #fab387;
+}
+#app .vditor-reset pre code .token.operator,
+#app .vditor-reset pre code .token.entity,
+#app .vditor-reset pre code .hljs-operator {
+  color: #89dceb;
+}
+#app .vditor-reset pre code .token.operator,
+#app .vditor-reset pre code .token.entity,
+#app .vditor-reset pre code .token.url {
+  background: transparent;
+}
+#app .vditor-reset pre code .token.class-name,
+#app .vditor-reset pre code .token.type,
+#app .vditor-reset pre code .token.namespace,
+#app .vditor-reset pre code .token.attr-name,
+#app .vditor-reset pre code .hljs-title.class_,
+#app .vditor-reset pre code .hljs-type,
+#app .vditor-reset pre code .hljs-attr,
+#app .vditor-reset pre code .hljs-selector-class {
+  color: #f9e2af;
+}
+#app .vditor-reset pre code .token.property,
+#app .vditor-reset pre code .token.symbol,
+#app .vditor-reset pre code .token.annotation,
+#app .vditor-reset pre code .hljs-property,
+#app .vditor-reset pre code .hljs-attribute,
+#app .vditor-reset pre code .hljs-symbol,
+#app .vditor-reset pre code .hljs-meta,
+#app .vditor-reset pre code .hljs-selector-id,
+#app .vditor-reset pre code .hljs-selector-attr,
+#app .vditor-reset pre code .hljs-selector-pseudo {
+  color: #b4befe;
+}
+#app .vditor-reset pre code .token.regex,
+#app .vditor-reset pre code .hljs-regexp {
+  color: #f5c2e7;
+}
+#app .vditor-reset pre code .token.comment,
+#app .vditor-reset pre code .token.prolog,
+#app .vditor-reset pre code .token.doctype,
+#app .vditor-reset pre code .token.cdata,
+#app .vditor-reset pre code .hljs-comment,
+#app .vditor-reset pre code .hljs-quote {
+  color: #7f849c;
+  font-style: italic;
+}
+#app .vditor-reset pre code .token.punctuation,
+#app .vditor-reset pre code .hljs-punctuation {
+  color: #9399b2;
+}
+#app .vditor-reset pre code .token.tag,
+#app .vditor-reset pre code .token.deleted,
+#app .vditor-reset pre code .token.important,
+#app .vditor-reset pre code .hljs-tag,
+#app .vditor-reset pre code .hljs-name,
+#app .vditor-reset pre code .hljs-deletion,
+#app .vditor-reset pre code .hljs-section {
+  color: #f38ba8;
+}
+#app .vditor-reset pre code .token.important {
+  font-weight: bold;
+}
+#app .vditor-reset pre code .token.interpolation,
+#app .vditor-reset pre code .hljs-subst {
+  color: #cdd6f4;
+}
 #app .vditor-reset pre,
 #app .vditor-reset pre[class*="language-"],
 #app .vditor-reset .highlight pre,
@@ -292,52 +403,6 @@
 }
 #app .vditor-reset table tr:hover td {
   background-color: #313244;
-}
-#app .vditor-reset pre code .hljs-keyword,
-#app .vditor-reset pre code .hljs-selector-tag {
-  color: #cba6f7;
-}
-#app .vditor-reset pre code .hljs-string,
-#app .vditor-reset pre code .hljs-addition,
-#app .vditor-reset pre code .hljs-regexp {
-  color: #a6e3a1;
-}
-#app .vditor-reset pre code .hljs-title,
-#app .vditor-reset pre code .hljs-title.function_ {
-  color: #89b4fa;
-}
-#app .vditor-reset pre code .hljs-number,
-#app .vditor-reset pre code .hljs-built_in,
-#app .vditor-reset pre code .hljs-literal {
-  color: #fab387;
-}
-#app .vditor-reset pre code .hljs-comment,
-#app .vditor-reset pre code .hljs-quote {
-  color: #7f849c;
-  font-style: italic;
-}
-#app .vditor-reset pre code .hljs-title.class_,
-#app .vditor-reset pre code .hljs-type,
-#app .vditor-reset pre code .hljs-attr {
-  color: #f9e2af;
-}
-#app .vditor-reset pre code .hljs-operator {
-  color: #89dceb;
-}
-#app .vditor-reset pre code .hljs-variable {
-  color: #cdd6f4;
-}
-#app .vditor-reset pre code .hljs-punctuation {
-  color: #9399b2;
-}
-#app .vditor-reset pre code .hljs-property,
-#app .vditor-reset pre code .hljs-attribute {
-  color: #b4befe;
-}
-#app .vditor-reset pre code .hljs-tag,
-#app .vditor-reset pre code .hljs-name,
-#app .vditor-reset pre code .hljs-deletion {
-  color: #f38ba8;
 }
 #app .vditor-reset.vditor-sv {
   font-family: "JetBrains Mono", "Cascadia Code", "SimSun", monospace !important;
