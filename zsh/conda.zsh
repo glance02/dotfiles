@@ -38,4 +38,7 @@ if [[ -x $conda_root/bin/mamba ]] && ! typeset -f mamba >/dev/null; then
   eval "$("$MAMBA_EXE" shell hook --shell zsh --root-prefix "$conda_root")"
 fi
 
+# 禁止 Conda 修改提示符，由 Starship 统一显示环境名称
+export CONDA_CHANGEPS1=false
+
 unset conda_root
