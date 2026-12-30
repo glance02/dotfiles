@@ -16,3 +16,7 @@ if [[ -r "$HOME/.clashctl/scripts/cmd/clashctl.sh" ]]; then
   export CLASHCTL_HOME="$HOME/.clashctl"
   source "$CLASHCTL_HOME/scripts/cmd/clashctl.sh"
 fi
+
+# UTF-8 字符编码
+export LANG=C.UTF-8
+export LC_ALL=C.UTF-8

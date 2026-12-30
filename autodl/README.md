@@ -38,6 +38,29 @@ command -v starship zoxide yazi ya tmux
 
 `type y` 应显示它是一个 Shell 函数，其余命令应各自输出路径。
 
+## 默认登录 Zsh
+
+安装脚本会保留原来的登录 Shell。确认 Zsh 启动正常后，以 root 身份执行一次以下命令，让后续 SSH 登录默认进入 Zsh。
+
+```bash
+chsh -s /usr/bin/zsh
+```
+
+保留当前会话，另开一个 SSH 连接，检查账户设置和实际运行的 Shell。
+
+```bash
+getent passwd root | cut -d: -f7
+ps -p "$$" -o comm=
+```
+
+预期分别输出 `/usr/bin/zsh` 和 `zsh`。如果第一项正确，Winc 里却仍显示 `bash`，检查连接设置是否指定了 Bash 启动命令。
+
+如需恢复 Bash，执行以下命令后重新登录。
+
+```bash
+chsh -s /bin/bash
+```
+
 ## 日常使用
 
 | 操作         | 用法                                                                     |
