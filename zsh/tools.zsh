@@ -13,11 +13,13 @@ fi
 # 退出 Yazi 时切换到最后浏览的目录
 if command -v yazi >/dev/null; then
   function y() {
-    local tmp cwd
+    local tmp cwd result
     tmp=$(mktemp -t 'yazi-cwd.XXXXXX') || return 1
     command yazi "$@" --cwd-file="$tmp"
-    IFS= read -r -d '' cwd < "$tmp"
+    result=$?
+    IFS= read -r -d '' cwd < "$tmp" || true
     command rm -f -- "$tmp"
+    (( result == 0 )) || return "$result"
     if [[ -d $cwd && $cwd != $PWD ]]; then
       builtin cd -- "$cwd"
     fi

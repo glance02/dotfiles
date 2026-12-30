@@ -1,2 +1,4 @@
 zsh/.zshrc text eol=lf
 zsh/*.zsh text eol=lf
+install-autodl text eol=lf
+autodl/*.sh text eol=lf

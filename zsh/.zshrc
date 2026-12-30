@@ -4,6 +4,8 @@ dotfiles_zsh=${dotfiles_zsh:A:h}
 
 if [[ $OSTYPE == darwin* ]]; then
   source "$dotfiles_zsh/macos.zsh"
+elif [[ -r ~/.config/zsh/autodl.zsh ]]; then
+  source ~/.config/zsh/autodl.zsh
 fi
 
 # Tab 补全

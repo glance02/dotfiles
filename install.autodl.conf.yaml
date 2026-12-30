@@ -1,0 +1,11 @@
+- defaults:
+    link:
+      create: true
+      force: false
+      relink: false
+
+- link:
+    ~/.zshrc: zsh/.zshrc
+    ~/.config/zsh/autodl.zsh: zsh/autodl.zsh
+    ~/.config/starship.toml: starship/.config/starship.toml
+    ~/.config/yazi: yazi/.config/yazi
