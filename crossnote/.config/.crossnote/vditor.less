@@ -24,7 +24,17 @@
   }
   // Keep one editable box. Overlay only highlighted code, never diagrams or math.
   @supports (anchor-scope: --source) {
+    // Use the same metrics with or without highlighted tokens. Vditor gives
+    // previews a 27px minimum that otherwise shifts short, single-line blocks.
+    .vditor-ir__node[data-type="code-block"],
+    .vditor-wysiwyg__block[data-type="code-block"] {
+      &:has(> pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code:not(.vditor-linenumber)):not(:has(> pre > code :is(svg, canvas, img, .katex))) {
+        > pre { .code-layout(); }
+        > pre > code.hljs span { font: inherit; }
+      }
+    }
     .code-layout() {
+      min-height: 0;
       box-sizing: border-box;
       white-space: pre-wrap;
       > code, > code span {
@@ -43,21 +53,12 @@
         margin: 0;
       }
     }
-    // Match the editable layer even before focus, including wrapped lines.
-    .vditor-ir__node[data-type="code-block"] > pre.vditor-ir__preview:has(> code.hljs:not(.vditor-linenumber) span[class*="hljs-"]),
-    .vditor-wysiwyg__block[data-type="code-block"] > pre.vditor-wysiwyg__preview:has(> code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) {
-      .code-layout();
-      code span { font: inherit; }
-    }
     .vditor-ir__node--expand[data-type="code-block"],
     .vditor-wysiwyg__block[data-type="code-block"] {
       position: relative;
       anchor-scope: --source;
       > pre:not([style*="display: none"]):not([style*="display:none"]):has(+ pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) {
         anchor-name: --source;
-        &, & + pre {
-          .code-layout();
-        }
         > code {
           caret-color: @rosewater;
           -webkit-text-fill-color: transparent;
@@ -78,7 +79,6 @@
           user-select: none;
           overflow: hidden;
           z-index: 1;
-          code span { font: inherit; }
         }
       }
     }

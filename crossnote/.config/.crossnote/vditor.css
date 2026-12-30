@@ -214,21 +214,22 @@
   margin-bottom: 1em;
 }
 @supports (anchor-scope: --source) {
-  #app .vditor-reset .vditor-ir__node[data-type="code-block"] > pre.vditor-ir__preview:has( > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]),
-  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre.vditor-wysiwyg__preview:has( > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) {
+  #app .vditor-reset .vditor-ir__node[data-type="code-block"]:has( > pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code:not(.vditor-linenumber)):not(:has( > pre > code :is(svg, canvas, img, .katex))) > pre,
+  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"]:has( > pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code:not(.vditor-linenumber)):not(:has( > pre > code :is(svg, canvas, img, .katex))) > pre {
+    min-height: 0;
     box-sizing: border-box;
     white-space: pre-wrap;
     transition: none;
   }
-  #app .vditor-reset .vditor-ir__node[data-type="code-block"] > pre.vditor-ir__preview:has( > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code,
-  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre.vditor-wysiwyg__preview:has( > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code,
-  #app .vditor-reset .vditor-ir__node[data-type="code-block"] > pre.vditor-ir__preview:has( > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code span,
-  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre.vditor-wysiwyg__preview:has( > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code span {
+  #app .vditor-reset .vditor-ir__node[data-type="code-block"]:has( > pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code:not(.vditor-linenumber)):not(:has( > pre > code :is(svg, canvas, img, .katex))) > pre > code,
+  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"]:has( > pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code:not(.vditor-linenumber)):not(:has( > pre > code :is(svg, canvas, img, .katex))) > pre > code,
+  #app .vditor-reset .vditor-ir__node[data-type="code-block"]:has( > pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code:not(.vditor-linenumber)):not(:has( > pre > code :is(svg, canvas, img, .katex))) > pre > code span,
+  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"]:has( > pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code:not(.vditor-linenumber)):not(:has( > pre > code :is(svg, canvas, img, .katex))) > pre > code span {
     overflow-wrap: anywhere;
     word-break: normal;
   }
-  #app .vditor-reset .vditor-ir__node[data-type="code-block"] > pre.vditor-ir__preview:has( > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code,
-  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre.vditor-wysiwyg__preview:has( > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code {
+  #app .vditor-reset .vditor-ir__node[data-type="code-block"]:has( > pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code:not(.vditor-linenumber)):not(:has( > pre > code :is(svg, canvas, img, .katex))) > pre > code,
+  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"]:has( > pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code:not(.vditor-linenumber)):not(:has( > pre > code :is(svg, canvas, img, .katex))) > pre > code {
     display: block;
     white-space: inherit;
     overflow: visible;
@@ -238,8 +239,8 @@
     padding: 0;
     margin: 0;
   }
-  #app .vditor-reset .vditor-ir__node[data-type="code-block"] > pre.vditor-ir__preview:has( > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) code span,
-  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre.vditor-wysiwyg__preview:has( > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) code span {
+  #app .vditor-reset .vditor-ir__node[data-type="code-block"]:has( > pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code:not(.vditor-linenumber)):not(:has( > pre > code :is(svg, canvas, img, .katex))) > pre > code.hljs span,
+  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"]:has( > pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code:not(.vditor-linenumber)):not(:has( > pre > code :is(svg, canvas, img, .katex))) > pre > code.hljs span {
     font: inherit;
   }
   #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"],
@@ -250,38 +251,6 @@
   #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]),
   #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) {
     anchor-name: --source;
-  }
-  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]),
-  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]),
-  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre,
-  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre {
-    box-sizing: border-box;
-    white-space: pre-wrap;
-    transition: none;
-  }
-  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code,
-  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code,
-  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre > code,
-  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre > code,
-  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code span,
-  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code span,
-  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre > code span,
-  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre > code span {
-    overflow-wrap: anywhere;
-    word-break: normal;
-  }
-  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code,
-  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code,
-  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre > code,
-  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre > code {
-    display: block;
-    white-space: inherit;
-    overflow: visible;
-    tab-size: 4;
-    line-height: 1.6;
-    font-variant-ligatures: none;
-    padding: 0;
-    margin: 0;
   }
   #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code,
   #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) > code {
@@ -305,10 +274,6 @@
     user-select: none;
     overflow: hidden;
     z-index: 1;
-  }
-  #app .vditor-reset .vditor-ir__node--expand[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) code span,
-  #app .vditor-reset .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]):has( + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) code span {
-    font: inherit;
   }
 }
 #app .vditor-reset ::selection {
