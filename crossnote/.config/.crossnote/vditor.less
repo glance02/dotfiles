@@ -1,0 +1,116 @@
+.vditor-overrides() {
+  // Vditor keeps editable code and its rendered preview side by side in the DOM.
+  .vditor-ir__node--expand[data-type="code-block"] > .vditor-ir__preview,
+  .vditor-wysiwyg__block[data-type="code-block"] > pre:not([style*="display: none"]):not([style*="display:none"]) + .vditor-wysiwyg__preview {
+    display: none !important;
+  }
+  .vditor-ir__node[data-type="code-block"] {
+    // Vditor expands all markers inline. The source pre needs a single box
+    // between the fences so the highlighted overlay has a stable anchor.
+    > pre.vditor-ir__marker--pre {
+      transition: none;
+    }
+    &.vditor-ir__node--expand > pre.vditor-ir__marker--pre {
+      display: block;
+    }
+    &:not(.vditor-ir__node--expand) > pre.vditor-ir__marker--pre {
+      border: 0;
+      margin: 0;
+      padding: 0;
+    }
+  }
+  .vditor-wysiwyg__block[data-type="code-block"] > pre:first-child {
+    margin-bottom: 1em;
+  }
+  // Keep one editable box. Overlay only highlighted code, never diagrams or math.
+  @supports (anchor-scope: --source) {
+    // Use the same metrics with or without highlighted tokens. Vditor gives
+    // previews a 27px minimum that otherwise shifts short, single-line blocks.
+    .vditor-ir__node[data-type="code-block"],
+    .vditor-wysiwyg__block[data-type="code-block"] {
+      &:has(> pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code:not(.vditor-linenumber)):not(:has(> pre > code :is(svg, canvas, img, .katex))) {
+        > pre { .code-layout(); }
+        > pre > code.hljs span { font: inherit; }
+      }
+    }
+    .code-layout() {
+      min-height: 0;
+      box-sizing: border-box;
+      white-space: pre-wrap;
+      > code, > code span {
+        overflow-wrap: anywhere;
+        word-break: normal;
+      }
+      transition: none;
+      > code {
+        display: block;
+        white-space: inherit;
+        overflow: visible;
+        tab-size: 4;
+        line-height: 1.6;
+        font-variant-ligatures: none;
+        padding: 0;
+        margin: 0;
+      }
+    }
+    .vditor-ir__node--expand[data-type="code-block"],
+    .vditor-wysiwyg__block[data-type="code-block"] {
+      position: relative;
+      anchor-scope: --source;
+      > pre:not([style*="display: none"]):not([style*="display:none"]):has(+ pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) > code.hljs:not(.vditor-linenumber) span[class*="hljs-"]) {
+        anchor-name: --source;
+        > code {
+          caret-color: @rosewater;
+          -webkit-text-fill-color: transparent;
+        }
+        & + pre:is(.vditor-ir__preview, .vditor-wysiwyg__preview) {
+          display: block !important;
+          position: absolute;
+          position-anchor: --source;
+          top: anchor(top);
+          left: anchor(left);
+          width: anchor-size(width);
+          height: anchor-size(height);
+          margin: 0;
+          min-height: 0;
+          background: transparent !important;
+          border-color: transparent !important;
+          pointer-events: none;
+          user-select: none;
+          overflow: hidden;
+          z-index: 1;
+        }
+      }
+    }
+  }
+  font-size: 16px !important;
+  line-height: 1.75 !important;
+  caret-color: @rosewater;
+  ::selection { background: fade(@blue, 32%); }
+  h1, h2, h3, h4, h5, h6 { line-height: 1.35; }
+  table tr:nth-child(even) td { background-color: @mantle; }
+  table tr:hover td { background-color: @surface0; }
+  &.vditor-sv {
+    font-family: "JetBrains Mono", "Cascadia Code", "SimSun", monospace !important;
+  }
+}
+html, body, #app { background-color: @mpe-base; color: @mpe-text; }
+#app {
+  --panel-background-color: @mpe-base;
+  --toolbar-background-color: @mpe-base;
+  --toolbar-icon-color: @mpe-subtext0;
+  --toolbar-icon-hover-color: @mpe-blue;
+  --textarea-background-color: @mpe-base;
+  --textarea-text-color: @mpe-text;
+  --second-color: @mpe-subtext0;
+  --border-color: @mpe-surface1;
+  --ir-heading-color: @mpe-blue;
+  --ir-title-color: @mpe-subtext0;
+  --ir-bi-color: @mpe-sky;
+  --ir-link-color: @mpe-blue;
+  --ir-bracket-color: @mpe-subtext0;
+  --ir-paren-color: @mpe-sky;
+  .vditor-toolbar, .vditor-outline { background-color: @mpe-base; color: @mpe-text; }
+  .vditor-panel, .vditor-hint { background-color: @mpe-surface0; color: @mpe-text; }
+}
+#ln-gutter .ln { color: @mpe-subtext0; }

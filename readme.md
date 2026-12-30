@@ -54,21 +54,23 @@ powershell/
 
 PowerShell 5.1 和 PowerShell 7 的 profile 都由 `install.conf.yaml` 自动链接。
 
-## Linux 使用说明
+## AutoDL
 
-Linux 直接使用 `$HOME/.config` 下的配置路径。克隆仓库后，在仓库根目录执行：
-
-```bash
-./install
-```
-
-安装前可以预览变化：
+在 x86_64 的 AutoDL 实例中以 root 身份进入仓库，运行以下命令。需要 Git、Python 3 和 GitHub 网络访问。
 
 ```bash
-./install -n
+bash autodl/tools.sh  # 已安装工具时可跳过
+./install-autodl -n   # 预览 Dotbot 链接
+./install-autodl      # 创建链接
+zsh
+ya pkg install        # 首次使用或插件清单更新后执行
 ```
 
-Dotbot 会根据 `install.conf.yaml` 创建或更新配置链接。Neovim、Yazi、WezTerm、Glow、Rclone、Starship 和 Crossnote 的配置都会按目录结构链接到 `$HOME`。
+`install-autodl` 和 `install-macos` 使用相同的 Dotbot 入口。AutoDL 配置保留冲突文件，默认登录 Shell 不变。
+
+- `autodl/tools.sh` 通过 apt 安装 Zsh、语法高亮、tmux 及下载依赖。Starship、zoxide、Yazi 和 ya 放在 `~/.local/bin`。
+- `~/.config/yazi` 直接链接到仓库的 `yazi/.config/yazi`。用 `y` 或 `y 路径` 打开 Yazi，按 `q` 回到最后浏览的目录。
+- 用 `tmux new -s train zsh` 开始训练会话，用 `tmux attach -t train` 恢复。
 
 ## macOS Rime 配置
 
@@ -83,11 +85,20 @@ Dotbot 会根据 `install.conf.yaml` 创建或更新配置链接。Neovim、Yazi
 
 `install-macos` 会自动初始化 Dotbot 子模块。第一条命令仅预览链接，确认目标路径都指向仓库中对应的配置目录后，再运行第二条创建链接。之后在鼠须管菜单中执行“重新部署”。
 
-## macOS zsh 配置
+## macOS 和 AutoDL 共用的 Zsh 配置
 
-在 `zsh/.zshrc` 维护 Tab 补全、共享命令历史、zoxide 和 Starship。`./install-macos` 会把它链接到 `~/.zshrc`。如果该路径已有文件或指向其他位置的链接，Dotbot 会保留原配置并报告冲突。首次迁移时，先备份并移开旧文件，查看其中需要保留的环境配置，再运行 `./install-macos -n` 预览链接，确认后运行 `./install-macos`。
+macOS 继续使用 `./install-macos` 链接 `zsh/.zshrc`。该安装器启用了强制链接，执行前请备份已有配置。AutoDL 的安装命令见上文。
 
-zoxide 和 Starship 只在已安装时加载。可以用 `brew install starship zoxide` 安装，之后新开一个终端标签页。
+只需链接 `~/.zshrc`，请保留仓库中的整个 `zsh/` 目录。入口文件会沿软链接找到同目录的配置。
+
+| 文件 | 修改内容 |
+| --- | --- |
+| `zsh/.zshrc` | 加载顺序、补全和历史记录 |
+| `zsh/macos.zsh` | Homebrew、n2n 和 Clash，仅 macOS 加载 |
+| `zsh/autodl.zsh` | AutoDL 工具路径，仅 AutoDL 安装器链接 |
+| `zsh/conda.zsh` | Conda 和 Mamba 的查找与初始化 |
+| `zsh/tools.zsh` | zoxide、Starship、lazygit、Yazi 和语法高亮 |
+| `~/.zshrc.local` | 本机覆盖项，在 Conda 之后、可选工具之前加载，无需提交 |
 
 ## Windows 相关配置
 

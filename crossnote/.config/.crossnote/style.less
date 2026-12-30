@@ -1,31 +1,22 @@
 /* Please visit the URL below for more information: */
 /*   https://shd101wyy.github.io/markdown-preview-enhanced/#/customize-css */
 
-// 主题切换：
-// 1. 切换 `.markdown-preview.markdown-preview` 里的 import。
-// 2. 同步切换下面这组 MPE 外层界面变量。
+// 只需切换这里的文件名（mocha、latte、frappe、macchiato）。
+// Markdown Editor 需要重新运行 node build-vditor.cjs。
+.catppuccin() {
+  @import "themes/catppuccin-mocha.less";
+}
 
-// Mocha：用于预览外层界面、侧栏、工具栏。
-@mpe-base: #1e1e2e;
-@mpe-surface0: #313244;
-@mpe-surface1: #45475a;
-@mpe-text: #cdd6f4;
-@mpe-subtext0: #a6adc8;
-@mpe-blue: #89b4fa;
-@mpe-sky: #89dceb;
-
-// Latte：如果切到浅色主题，取消下面注释并注释掉 Mocha 变量。
-// @mpe-base: #eff1f5;
-// @mpe-surface0: #ccd0da;
-// @mpe-surface1: #bcc0cc;
-// @mpe-text: #4c4f69;
-// @mpe-subtext0: #6c6f85;
-// @mpe-blue: #1e66f5;
-// @mpe-sky: #04a5e5;
+@mpe-base: .catppuccin[@base];
+@mpe-surface0: .catppuccin[@surface0];
+@mpe-surface1: .catppuccin[@surface1];
+@mpe-text: .catppuccin[@text];
+@mpe-subtext0: .catppuccin[@subtext0];
+@mpe-blue: .catppuccin[@blue];
+@mpe-sky: .catppuccin[@sky];
 
 .markdown-preview.markdown-preview {
-  @import "themes/catppuccin-mocha.less";
-  // @import "themes/catppuccin-latte.less";
+  .catppuccin();
 
   // 正文使用宋体；代码字体在 Catppuccin 主题文件里定义。
   font-family: "宋体", "SimSun","汉仪正圆", serif;
@@ -41,27 +32,49 @@
     padding-bottom: 0.2em;
   }
 
-  // Prism 代码高亮：覆盖 MPE 导出 HTML 自带的默认浅色 token。
-  .token.keyword              { color: @mauve; }
-  .token.string               { color: @green; }
-  .token.function             { color: @blue; }
-  .token.number               { color: @peach; }
-  .token.comment              { color: @overlay1; font-style: italic; }
-  .token.class-name           { color: @yellow; }
-  .token.operator             { color: @sky; }
-  .token.variable             { color: @text; }
-  .token.punctuation          { color: @overlay2; }
-  .token.boolean              { color: @peach; }
-  .token.property             { color: @lavender; }
-  .token.tag                  { color: @red; }
-  .token.attr-name            { color: @yellow; }
-  .token.attr-value           { color: @green; }
-  .token.builtin              { color: @peach; }
-  .token.selector             { color: @mauve; }
-  .token.important            { color: @red; font-weight: bold; }
+  // MPE 使用 Prism，Markdown Editor 使用 Highlight.js。只为已有标记着色。
+  pre code {
+    .token.keyword, .token.selector, .token.atrule,
+    .hljs-keyword, .hljs-selector-tag, .hljs-doctag { color: @mauve; }
+
+    .token.function, .token.function-name, .token.url,
+    .hljs-title, .hljs-link { color: @blue; }
+
+    .token.builtin, .token.builtin-name, .token.function.builtin,
+    .hljs-built_in, .hljs-variable.language_ { color: @sapphire; }
+
+    .token.string, .token.char, .token.attr-value, .token.inserted,
+    .hljs-string, .hljs-addition { color: @green; }
+
+    .token.variable, .token.environment, .token.interpolation-punctuation,
+    .hljs-variable, .hljs-template-variable { color: @flamingo; }
+
+    .token.parameter, .token.number, .token.boolean, .token.constant,
+    .hljs-params, .hljs-number, .hljs-literal { color: @peach; }
+
+    .token.operator, .token.entity, .hljs-operator { color: @sky; }
+    // Prism 默认给运算符和 URL 加浅色底。
+    .token.operator, .token.entity, .token.url { background: transparent; }
+
+    .token.class-name, .token.type, .token.namespace, .token.attr-name,
+    .hljs-title.class_, .hljs-type, .hljs-attr, .hljs-selector-class { color: @yellow; }
+
+    .token.property, .token.symbol, .token.annotation,
+    .hljs-property, .hljs-attribute, .hljs-symbol, .hljs-meta,
+    .hljs-selector-id, .hljs-selector-attr, .hljs-selector-pseudo { color: @lavender; }
+
+    .token.regex, .hljs-regexp { color: @pink; }
+    .token.comment, .token.prolog, .token.doctype, .token.cdata,
+    .hljs-comment, .hljs-quote { color: @overlay1; font-style: italic; }
+    .token.punctuation, .hljs-punctuation { color: @overlay2; }
+    .token.tag, .token.deleted, .token.important,
+    .hljs-tag, .hljs-name, .hljs-deletion, .hljs-section { color: @red; }
+    .token.important { font-weight: bold; }
+    .token.interpolation, .hljs-subst { color: @text; }
+  }
 
   // 导出 HTML 时，MPE 默认会给 `pre[class*=language-]` 白底；
-  // 这里显式压回 Mocha 代码块背景。
+  // 这里使用当前主题的代码块背景。
   pre,
   pre[class*="language-"],
   .highlight pre,
@@ -359,8 +372,22 @@ body > footer {
     letter-spacing: 0 !important;
   }
 
-  html body .markdown-preview pre,
-  html body .markdown-preview pre[class*="language-"] {
+  html body .markdown-preview.markdown-preview table tbody tr,
+  html body .markdown-preview.markdown-preview table td {
+    background: #ffffff !important;
+  }
+
+  html body .markdown-preview.markdown-preview blockquote,
+  html body .markdown-preview.markdown-preview .code-chunk,
+  html body .markdown-preview.markdown-preview .code-chunk .input-div,
+  html body .markdown-preview.markdown-preview .code-chunk .output-div {
+    background: #f6f8fa !important;
+    color: #111111 !important;
+  }
+
+  html body .markdown-preview.markdown-preview pre,
+  html body .markdown-preview.markdown-preview .highlight pre,
+  html body .markdown-preview.markdown-preview pre[class*="language-"] {
     background: #f6f8fa !important;
     color: #111111 !important;
     border: 1px solid #111111 !important;
@@ -369,7 +396,8 @@ body > footer {
     word-break: break-word !important;
   }
 
-  html body .markdown-preview pre code {
+  html body .markdown-preview.markdown-preview pre code,
+  html body .markdown-preview.markdown-preview pre code[class*="language-"] {
     background: transparent !important;
     color: #111111 !important;
     white-space: pre-wrap !important;
@@ -377,15 +405,7 @@ body > footer {
     word-break: break-word !important;
   }
 
-  html body .markdown-preview pre code.language-bash .token.function,
-  html body .markdown-preview pre code.language-bash .token.builtin,
-  html body .markdown-preview pre code.language-bash .token.parameter,
-  html body .markdown-preview pre code.language-sh .token.function,
-  html body .markdown-preview pre code.language-sh .token.builtin,
-  html body .markdown-preview pre code.language-sh .token.parameter,
-  html body .markdown-preview pre code.language-shell .token.function,
-  html body .markdown-preview pre code.language-shell .token.builtin,
-  html body .markdown-preview pre code.language-shell .token.parameter {
+  html body .markdown-preview.markdown-preview pre code .token {
     color: #111111 !important;
   }
 }
