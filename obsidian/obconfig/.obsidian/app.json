@@ -1,6 +1,6 @@
 {
   "spellcheck": false,
-  "vimMode": true,
+  "vimMode": false,
   "readableLineLength": true,
   "showIndentGuide": false,
   "promptDelete": false,

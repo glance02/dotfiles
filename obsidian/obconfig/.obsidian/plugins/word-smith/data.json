@@ -87,7 +87,7 @@
   "focusedFileMode": false,
   "enableTypewriter": false,
   "editorPaddingH": 100,
-  "zenEnabled": true,
+  "zenEnabled": false,
   "zenTitlebarMatch": true,
   "enableLetterbox": false,
   "letterboxLines": 8,
@@ -702,8 +702,8 @@
     "何处/T/T.md": 3045,
     "何处/T/大纲.md": 150,
     "11月/11.25.md": 491,
-    "恶人书/大纲.md": 585,
-    "恶人书/雪债.md": 713,
+    "恶人书/大纲.md": 1000,
+    "恶人书/雪债.md": 1412,
     "虫/大纲.md": 578,
     "11月/11.27.md": 1202,
     "file:/Users/glance/Desktop/驾校/小技巧.md": 50,
@@ -712,7 +712,9 @@
     "12月/12.04.md": 553,
     "file:/Users/glance/Downloads/六月初二，宜嫁娶.md": 8921,
     "12月/12.09.md": 1009,
-    "恶人书/雪债1.md": 0
+    "12月/12.17.md": 942,
+    "12月/12.25.md": 460,
+    "12月/12.26.md": 691
   },
   "exportOpts": {
     "format": "docx",

@@ -156,6 +156,14 @@
   },
   "savedSessions": [
     {
+      "sessionId": "01a28369-a7af-71c0-8702-38ae708150ac",
+      "agentId": "codex-acp",
+      "cwd": "/Users/glance/code/obsidian/Novel",
+      "title": "这里的大致流程你觉得什么样比较合适？通过什么方式找到林氏？",
+      "createdAt": "2026-12-17T09:53:20.034Z",
+      "updatedAt": "2026-12-17T09:53:20.035Z"
+    },
+    {
       "sessionId": "01a231e3-46ca-7032-a860-a3940da6a32e",
       "agentId": "codex-acp",
       "cwd": "/Users/glance/code/obsidian/Novel",
