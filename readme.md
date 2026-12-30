@@ -54,21 +54,21 @@ powershell/
 
 PowerShell 5.1 和 PowerShell 7 的 profile 都由 `install.conf.yaml` 自动链接。
 
-## Linux 使用说明
+## Linux 安装 Zsh 配置
 
-Linux 直接使用 `$HOME/.config` 下的配置路径。克隆仓库后，在仓库根目录执行：
-
-```bash
-./install
-```
-
-安装前可以预览变化：
+在仓库根目录执行以下命令，只链接 Zsh 配置。已有 ~/.zshrc 时，先检查并备份原配置。下面的命令不会覆盖已有文件。
 
 ```bash
-./install -n
+ln -s "$PWD/zsh/.zshrc" "$HOME/.zshrc"
+zsh
 ```
 
-Dotbot 会根据 `install.conf.yaml` 创建或更新配置链接。Neovim、Yazi、WezTerm、Glow、Rclone、Starship 和 Crossnote 的配置都会按目录结构链接到 `$HOME`。
+输入 `exit` 返回原来的 Shell。要复用 Starship 主题，安装 Starship 后再执行以下命令。
+
+```bash
+mkdir -p "$HOME/.config"
+ln -s "$PWD/starship/.config/starship.toml" "$HOME/.config/starship.toml"
+```
 
 ## macOS Rime 配置
 
@@ -83,11 +83,19 @@ Dotbot 会根据 `install.conf.yaml` 创建或更新配置链接。Neovim、Yazi
 
 `install-macos` 会自动初始化 Dotbot 子模块。第一条命令仅预览链接，确认目标路径都指向仓库中对应的配置目录后，再运行第二条创建链接。之后在鼠须管菜单中执行“重新部署”。
 
-## macOS zsh 配置
+## macOS 和 Linux 共用的 Zsh 配置
 
-在 `zsh/.zshrc` 维护 Tab 补全、共享命令历史、zoxide 和 Starship。`./install-macos` 会把它链接到 `~/.zshrc`。如果该路径已有文件或指向其他位置的链接，Dotbot 会保留原配置并报告冲突。首次迁移时，先备份并移开旧文件，查看其中需要保留的环境配置，再运行 `./install-macos -n` 预览链接，确认后运行 `./install-macos`。
+macOS 继续使用 `./install-macos` 链接 `zsh/.zshrc`。该安装器启用了强制链接，执行前请备份已有配置。Linux 的链接命令见上文。
 
-zoxide 和 Starship 只在已安装时加载。可以用 `brew install starship zoxide` 安装，之后新开一个终端标签页。
+只需链接 `~/.zshrc`，请保留仓库中的整个 `zsh/` 目录。入口文件会沿软链接找到同目录的配置。
+
+| 文件 | 修改内容 |
+| --- | --- |
+| `zsh/.zshrc` | 加载顺序、补全和历史记录 |
+| `zsh/macos.zsh` | Homebrew、n2n 和 Clash，仅 macOS 加载 |
+| `zsh/conda.zsh` | Conda 和 Mamba 的查找与初始化 |
+| `zsh/tools.zsh` | zoxide、Starship、lazygit、Yazi 和语法高亮 |
+| `~/.zshrc.local` | 本机覆盖项，在 Conda 之后、可选工具之前加载，无需提交 |
 
 ## Windows 相关配置
 
