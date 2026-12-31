@@ -84,7 +84,7 @@ mkdir -p ~/.config
 ln -sT "$PWD/tmux/.config/tmux" ~/.config/tmux
 ```
 
-基础配置可离线使用。要使用 Catppuccin Mocha、tmux-resurrect 和 [tmux-which-key](https://github.com/alexwforsythe/tmux-which-key)，首次安装 [TPM](https://github.com/tmux-plugins/tpm) 后启动 tmux。tmux-which-key 使用插件自带的默认菜单。
+基础配置可离线使用。要使用 Catppuccin Mocha、tmux-resurrect 和 [tmux-menus](https://github.com/jaclu/tmux-menus)，首次安装 [TPM](https://github.com/tmux-plugins/tpm) 后启动 tmux。
 
 ```bash
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
@@ -98,7 +98,7 @@ tmux
 | 按键 | 操作 |
 | --- | --- |
 | `r` / `?` | 重载配置 / 查看快捷键 |
-| 空格 | 打开默认菜单，按 `w` 进入窗口管理，按 Esc 关闭 |
+| 空格 | 打开 tmux-menus 默认菜单，按 Esc 关闭 |
 | `c` / `1` 至 `9` | 在当前目录新建窗口 / 切换窗口 |
 | `\|` / `-` | 左右分屏 / 上下分屏 |
 | `h j k l` / `H J K L` | 切换面板 / 调整大小 |
