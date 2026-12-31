@@ -6,6 +6,7 @@
 
 - link:
     ~/.zshrc: zsh/.zshrc
+    ~/.config/tmux: tmux/.config/tmux
     ~/.config/zsh/autodl.zsh: zsh/autodl.zsh
     ~/.config/starship.toml: starship/.config/starship.toml
     ~/.config/yazi: yazi/.config/yazi

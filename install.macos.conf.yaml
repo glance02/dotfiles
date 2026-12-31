@@ -9,6 +9,7 @@
 
 - link:
     ~/.zshrc: zsh/.zshrc
+    ~/.config/tmux: tmux/.config/tmux
     ~/.config/nvim: nvim/.config/nvim
     ~/.config/yazi: yazi/.config/yazi
     ~/.config/wezterm: wezterm/.config/wezterm

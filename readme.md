@@ -8,6 +8,9 @@
 nvim/
 └── .config/nvim/                    -> ~/.config/nvim/
 
+tmux/
+└── .config/tmux/                    -> ~/.config/tmux/
+
 yazi/
 └── .config/yazi/                    -> ~/.config/yazi/
     ├── init.lua, keymap.toml, ...   # 个人配置
@@ -71,6 +74,38 @@ ya pkg install        # 首次使用或插件清单更新后执行
 - `autodl/tools.sh` 通过 apt 安装 Zsh、语法高亮、tmux 及下载依赖。Starship、zoxide、Yazi 和 ya 放在 `~/.local/bin`。
 - `~/.config/yazi` 直接链接到仓库的 `yazi/.config/yazi`。用 `y` 或 `y 路径` 打开 Yazi，按 `q` 回到最后浏览的目录。
 - 用 `tmux new -s train zsh` 开始训练会话，用 `tmux attach -t train` 恢复。
+
+## tmux
+
+使用 tmux 3.2 或更高版本。macOS 和 AutoDL 的 Dotbot 配置会链接 `~/.config/tmux`。如果已有 `~/.tmux.conf`，先检查其中的配置，避免旧入口优先加载。WSL 可在仓库根目录单独创建链接（目标路径应不存在）。
+
+```bash
+mkdir -p ~/.config
+ln -sT "$PWD/tmux/.config/tmux" ~/.config/tmux
+```
+
+基础配置可离线使用。要使用 Catppuccin Mocha、tmux-resurrect 和 [tmux-which-key](https://github.com/alexwforsythe/tmux-which-key)，首次安装 [TPM](https://github.com/tmux-plugins/tpm) 后启动 tmux。tmux-which-key 使用插件自带的默认菜单。
+
+```bash
+git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
+tmux
+```
+
+已有会话可在其中运行 `tmux source-file ~/.config/tmux/tmux.conf`。按前缀键并松开，再按大写 `I` 下载插件。主题圆角需要本地终端字体支持相应字形。
+
+使用 tmux 默认前缀键 `Ctrl+b`。以下按键均在前缀之后使用。
+
+| 按键 | 操作 |
+| --- | --- |
+| `r` / `?` | 重载配置 / 查看快捷键 |
+| 空格 | 打开默认菜单，按 `w` 进入窗口管理，按 Esc 关闭 |
+| `c` / `1` 至 `9` | 在当前目录新建窗口 / 切换窗口 |
+| `\|` / `-` | 左右分屏 / 上下分屏 |
+| `h j k l` / `H J K L` | 切换面板 / 调整大小 |
+| `t` / `y` / `g` | 打开浮动终端 / Yazi / Lazygit，后两项需已安装对应程序 |
+| `[` | 进入复制模式，按 `v` 开始选择，按 `y` 复制 |
+| `d` | 脱离会话，保留运行中的任务 |
+| `Ctrl+s` / `Ctrl+r` | 使用 tmux-resurrect 保存 / 恢复布局，无法恢复已终止的训练进程 |
 
 ## macOS Rime 配置
 

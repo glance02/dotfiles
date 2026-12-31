@@ -80,6 +80,7 @@ tmux 可以在 SSH 断开后保留会话。实例关机或重启会终止训练�
 | 服务器路径                   | 仓库内容                                                              |
 | ---------------------------- | --------------------------------------------------------------------- |
 | `~/.zshrc`                 | [Zsh 入口](../zsh/.zshrc)                                                |
+| `~/.config/tmux`           | [tmux 配置](../tmux/.config/tmux)，[快捷键及可选插件](../readme.md#tmux) |
 | `~/.config/zsh/autodl.zsh` | [AutoDL 工具路径](../zsh/autodl.zsh)                                     |
 | `~/.config/starship.toml`  | [Starship 主题](../starship/.config/starship.toml)                       |
 | `~/.config/yazi`           | [完整 Yazi 配置](../yazi/.config/yazi)，包括快捷键、主题、VFS 和插件清单 |
